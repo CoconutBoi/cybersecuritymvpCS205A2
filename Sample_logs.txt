@@ -1,0 +1,38 @@
+# ===== Authentication Events =====
+FAILED LOGIN user1 192.168.1.10
+FAILED LOGIN user2 192.168.1.10
+FAILED LOGIN user3 192.168.1.10
+FAILED LOGIN user4 192.168.1.10
+FAILED LOGIN user5 192.168.1.10
+FAILED LOGIN user6 192.168.1.10
+
+FAILED LOGIN admin 192.168.1.20
+FAILED LOGIN admin 192.168.1.20
+FAILED LOGIN admin 192.168.1.20
+FAILED LOGIN admin 192.168.1.20
+FAILED LOGIN admin 192.168.1.20
+
+# ===== Successful Login (Normal Behaviour) =====
+LOGIN SUCCESS user1 192.168.1.15
+
+# ===== Port / Service Related Logs =====
+SERVICE START ssh port 22
+SERVICE START http port 80
+SERVICE START ftp port 21
+
+# ===== Suspicious Network Activity =====
+CONNECTION ATTEMPT 192.168.1.30 port 23
+CONNECTION ATTEMPT 192.168.1.30 port 23
+CONNECTION ATTEMPT 192.168.1.30 port 23
+
+CONNECTION ATTEMPT 192.168.1.40 port 445
+CONNECTION ATTEMPT 192.168.1.40 port 445
+CONNECTION ATTEMPT 192.168.1.40 port 445
+CONNECTION ATTEMPT 192.168.1.40 port 445
+
+# ===== System Warnings =====
+WARNING disk usage high
+WARNING repeated authentication failures detected
+
+# ===== Notes =====
+# This file simulates system and security logs for educational testing
